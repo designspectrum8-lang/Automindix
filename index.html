@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automindix | Beyond Limits</title>
+    <!-- Google Fonts: Inter and Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Motion JS for Animations -->
+    <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+    
+    <!-- Spline Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/new-logo.png" alt="Automindix Logo" class="logo-icon">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#industries">Industries</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#services">Services</a></li>
+                <li class="dropdown">
+                    <a href="#pages">Pages <i class="ph ph-caret-down"></i></a>
+                </li>
+                <li class="mobile-cta-li">
+                    <a href="contact.html" class="btn btn-primary mobile-nav-btn">
+                        Let's Talk <i class="ph ph-arrow-up-right"></i>
+                    </a>
+                </li>
+            </ul>
+            
+            <a href="contact.html" class="btn btn-primary nav-btn">
+                Let's Talk <i class="ph ph-arrow-up-right"></i>
+            </a>
+
+            <!-- Mobile Hamburger Toggle -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge badge-anim">
+                    <div class="status-dot"></div>
+                    Available now, only 3 spots left
+                </div>
+                
+                <h1 class="hero-title title-anim">
+                    Automation Agency<br>
+                    Beyond Limits.<br>
+                    Amplified With <span class="gradient-text">AI.</span>
+                </h1>
+                
+                <p class="hero-subtitle subtitle-anim">
+                    We help brands grow by creating intelligent, automated systems. Maximize efficiency, minimize costs—start scaling smarter today.
+                </p>
+                
+                <div class="hero-cta cta-anim">
+                    <a href="#works" class="btn btn-primary btn-lg">
+                        See Our Work <i class="ph ph-arrow-up-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual card-anim">
+                <iframe src="https://my.spline.design/nexbotrobotcharacterconcept-32sjheeTzxbG0p4NLZcIek5v/" frameborder="0" width="100%" height="100%"></iframe>
+            </div>
+        </div>
+    </header>
+
+    <section class="marquee-section logo-anim">
+        <!-- Logo Marquee placeholder -->
+        <p class="marquee-title">Trusted by innovative teams worldwide</p>
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <h3 class="marquee-logo">GRAPHO</h3>
+                <h3 class="marquee-logo">SIGNUM</h3>
+                <h3 class="marquee-logo">VECTRA</h3>
+                <h3 class="marquee-logo">AURA AI</h3>
+                <h3 class="marquee-logo">SYNAPSE</h3>
+                <h3 class="marquee-logo">GRAPHO</h3>
+                <h3 class="marquee-logo">SIGNUM</h3>
+                <h3 class="marquee-logo">VECTRA</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="mission" class="section mission-section">
+        <div class="container text-center">
+            <div class="hero-badge badge-anim" style="margin-bottom: 32px; display: inline-flex;">
+                Our Mission
+            </div>
+            <h2 class="mission-title title-anim">
+                We Drive <span class="gradient-text">Businesses</span><br>
+                To The <span class="gradient-text">Forefront</span> Of The Industries<br>
+                Through Comprehensive<br>
+                AI <span class="gradient-text">Automation.</span>
+            </h2>
+            <p class="mission-subtitle subtitle-anim text-muted">
+                First impressions matter. That's why our mission is to create clean, enduring designs that elevate. First impressions matter. That's why our mission.
+            </p>
+            <div class="cta-anim" style="margin-top: 40px;">
+                <a href="contact.html" class="link-cta">Book A Call <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+            
+            <div class="scroll-arrow delay-anim">
+                <i class="ph ph-arrow-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="section why-us">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 80px;">
+                <div class="hero-badge badge-anim" style="margin-bottom: 24px; display: inline-flex;">
+                    Why Us
+                </div>
+                <h2 class="section-title title-anim" style="margin-bottom: 16px;">Experience The Benefits<br>Of Our Expertise</h2>
+                <p class="text-muted subtitle-anim">That drives impactful gain powerful results</p>
+            </div>
+            
+            <div class="features-row">
+                <!-- Feature 1 -->
+                <div class="feature-card card-anim">
+                    <div class="feature-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon"><i class="ph ph-brain"></i></div>
+                    </div>
+                    <h3>Innovative Approach</h3>
+                    <p class="text-muted text-sm">Look for works that reflect a unique character and differentiate in a crowded marketplace.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card card-anim" style="animation-delay: 0.1s;">
+                    <div class="feature-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon"><i class="ph ph-thumbs-up"></i></div>
+                    </div>
+                    <h3>Seamless Experience</h3>
+                    <p class="text-muted text-sm">A seamless user experience across all devices, ensuring every interaction connects with the user.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card card-anim" style="animation-delay: 0.2s;">
+                    <div class="feature-bg"></div>
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon"><i class="ph ph-users-three"></i></div>
+                    </div>
+                    <h3>Ongoing Partnership</h3>
+                    <p class="text-muted text-sm">Find a new partner easily, not just providers, who offer ongoing support even after the project ends.</p>
+                </div>
+            </div>
+            
+            <div class="text-center cta-anim" style="margin-top: 40px;">
+                <a href="#pricing" class="btn btn-primary btn-lg" style="padding: 12px 24px; font-size: 0.95rem;">See Pricing <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+        </div>
+    </section>    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 80px;">
+                <div class="hero-badge badge-anim" style="margin-bottom: 24px; display: inline-flex;">
+                    Our Services
+                </div>
+                <h2 class="section-title title-anim" style="margin-bottom: 16px;">Expertise That Drives Quality</h2>
+                <p class="text-muted subtitle-anim" style="max-width: 500px; margin: 0 auto;">With deep expertise, we deliver quality solutions that drive success and exceed industry standards consistently.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Node Tree -->
+                <div class="service-panel card-anim">
+                    <h3>Plan & Organize</h3>
+                    <div class="service-graphic">
+                        <div class="node-tree">
+                            <div class="node-line n1"></div>
+                            <div class="node-line n2"></div>
+                            <div class="node-line n3"></div>
+                            <div class="particle p1"></div>
+                            <div class="particle p2"></div>
+                            <div class="particle p3"></div>
+                            <div class="center-node"><i class="ph ph-cube"></i></div>
+                            <div class="branch b1"><i class="ph ph-folder"></i></div>
+                            <div class="branch b2"><i class="ph ph-file"></i></div>
+                            <div class="branch b3"><i class="ph ph-calendar"></i></div>
+                        </div>
+                    </div>
+                    <p class="text-muted text-sm">We enhance efficiency by integrating apps and reducing downtime.</p>
+                </div>
+                
+                <!-- Service 2: Code snippets -->
+                <div class="service-panel card-anim" style="animation-delay: 0.1s;">
+                    <h3>Custom Projects</h3>
+                    <div class="service-graphic dark-code">
+                        <code id="code-typer">
+                            <!-- Code typed by JS -->
+                        </code>
+                    </div>
+                    <p class="text-muted text-sm">We created a versatile chatbot that understands diverse questions.</p>
+                </div>
+                
+                <!-- Service 3: Pipeline -->
+                <div class="service-panel card-anim" style="animation-delay: 0.2s;">
+                    <h3>Smart Automation</h3>
+                    <div class="service-graphic trigger-flow">
+                        <div class="t-step active"><i class="ph ph-gear"></i> Trigger</div>
+                        <div class="t-line"></div>
+                        <div class="t-step"><i class="ph ph-chat-teardrop"></i> Prompts</div>
+                        <div class="t-line"></div>
+                        <div class="t-step"><i class="ph ph-envelope-simple"></i> Send Email</div>
+                    </div>
+                    <p class="text-muted text-sm">We analyze operations and suggest AI solutions to boost efficiency.</p>
+                </div>
+            </div>
+
+            <div class="tags-container" style="margin: 40px 0 100px;">
+                <div class="tag"><i class="ph ph-lightning"></i> AI-Driven Solutions</div>
+                <div class="tag"><i class="ph ph-database"></i> Serverless Computing</div>
+                <div class="tag"><i class="ph ph-cloud"></i> Cloud Integration</div>
+                <div class="tag"><i class="ph ph-chart-line-up"></i> Data Insight</div>
+                <div class="tag"><i class="ph ph-trend-up"></i> Analytics</div>
+                <div class="tag"><i class="ph ph-shield-check"></i> API Security</div>
+                <div class="tag"><i class="ph ph-broadcast"></i> Real-Time</div>
+                <div class="tag"><i class="ph ph-target"></i> Ad Targeting</div>
+            </div>
+
+            <!-- New Feature: DepthDeck Carousel -->
+            <div class="feature-highlight-section">
+                <div class="section-header center-align" style="margin-bottom: 60px;">
+                    <div class="badge subtitle-anim">Core Capabilities</div>
+                    <h2 class="title-anim">More Than Just Automation</h2>
+                </div>
+                
+                <div class="services-carousel-wrapper">
+                    <div class="services-carousel" id="services-carousel">
+                        <!-- Service 1 -->
+                        <div class="service-card" data-index="0">
+                            <div class="s-card-icon"><i class="ph ph-bolt"></i></div>
+                            <h3>CRM<br>Automation</h3>
+                        </div>
+                        <!-- Service 2 -->
+                        <div class="service-card" data-index="1">
+                            <div class="s-card-icon"><i class="ph ph-database"></i></div>
+                            <h3>Financial<br>Automation</h3>
+                        </div>
+                        <!-- Service 3 -->
+                        <div class="service-card" data-index="2">
+                            <div class="s-card-icon"><i class="ph ph-puzzle-piece"></i></div>
+                            <h3>Workflow<br>Automation</h3>
+                        </div>
+                        <!-- Service 4 -->
+                        <div class="service-card" data-index="3">
+                            <div class="s-card-icon"><i class="ph ph-target"></i></div>
+                            <h3>Marketing<br>Automation</h3>
+                        </div>
+                        <!-- Service 5 -->
+                        <div class="service-card" data-index="4">
+                            <div class="s-card-icon"><i class="ph ph-chat-circle-dots"></i></div>
+                            <h3>Chatbots</h3>
+                        </div>
+                        <!-- Service 6 -->
+                        <div class="service-card" data-index="5">
+                            <div class="s-card-icon"><i class="ph ph-git-fork"></i></div>
+                            <h3>Business Process<br>Automation</h3>
+                        </div>
+                        <!-- Service 7 -->
+                        <div class="service-card" data-index="6">
+                            <div class="s-card-icon"><i class="ph ph-identification-card"></i></div>
+                            <h3>HR<br>Automation</h3>
+                        </div>
+                        <!-- View All -->
+                        <div class="service-card all-features" data-index="7">
+                            <div class="s-card-icon"><i class="ph ph-arrow-up-right"></i></div>
+                            <h3>View all<br>features</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-nav">
+                        <button class="c-nav-btn" id="c-prev"><i class="ph ph-caret-left"></i></button>
+                        <button class="c-nav-btn" id="c-next"><i class="ph ph-caret-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tags Row -->
+            <div class="tags-container">
+                <div class="tag pill-anim"><i class="ph-fill ph-lightning" style="color:#FF8A00"></i> AI-Driven Solutions</div>
+                <div class="tag pill-anim delay-1"><i class="ph-fill ph-database" style="color:#FF8A00"></i> Serverless Computing</div>
+                <div class="tag pill-anim delay-2"><i class="ph-fill ph-cloud" style="color:#FF8A00"></i> Cloud Integration</div>
+                <div class="tag pill-anim delay-3"><i class="ph-fill ph-chart-bar" style="color:#FF8A00"></i> Data Insight</div>
+            </div>
+            <div class="tags-container" style="margin-top: 16px;">
+                <div class="tag pill-anim delay-4"><i class="ph-fill ph-trend-up" style="color:#FF8A00"></i> Analytics</div>
+                <div class="tag pill-anim delay-5"><i class="ph-fill ph-shield-check" style="color:#FF8A00"></i> API Security</div>
+                <div class="tag pill-anim delay-6"><i class="ph-fill ph-broadcast" style="color:#FF8A00"></i> Real-Time</div>
+                <div class="tag pill-anim delay-7"><i class="ph-fill ph-target" style="color:#FF8A00"></i> Ad Targeting</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus Slice Carousel (AI Agents) Section -->
+    <section id="agents-carousel" class="section focus-carousel-section">
+        <div class="container">
+            <div class="works-header title-anim" style="margin-bottom: 40px; display: block; text-align: center;">
+                <h2 class="section-title text-center" style="margin-bottom: 12px; font-size: clamp(2rem, 4vw, 3rem);">Let's build <span class="gradient-text">zero human company</span></h2>
+                <p class="text-muted text-center" style="max-width: 600px; margin: 0 auto; font-size: clamp(0.9rem, 2vw, 1.1rem);">Hire AI Employees. Set Goals. Your Business Runs Itself.</p>
+            </div>
+            
+            <div class="focus-carousel-wrapper card-anim">
+                <div class="focus-carousel-container" id="focus-carousel-container">
+                    <!-- Slices will be rendered here dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="section works-section">
+        <div class="container">
+            <div class="works-header title-anim">
+                <h2 class="section-title">Selected <span class="gradient-text">Works</span></h2>
+                <a href="#" class="btn btn-primary">View All <i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <div class="works-interactive card-anim">
+                <div class="works-list">
+                    <div class="work-item active" data-target="work-1">
+                        <h3>Grapho AI</h3>
+                        <p class="text-muted">Automated customer support pipeline.</p>
+                    </div>
+                    <div class="work-item" data-target="work-2">
+                        <h3>VectraOps</h3>
+                        <p class="text-muted">Internal RAG knowledge base for HR.</p>
+                    </div>
+                    <div class="work-item" data-target="work-3">
+                        <h3>Signum CRM</h3>
+                        <p class="text-muted">AI-driven lead generation and outbound.</p>
+                    </div>
+                </div>
+                <div class="works-preview">
+                    <!-- Placeholder for the interactive images -->
+                    <div class="preview-img active" id="work-1">
+                        <img src="assets/images/work-grapho.png" alt="Grapho AI" loading="lazy">
+                    </div>
+                    <div class="preview-img" id="work-2" style="display: none;">
+                        <img src="assets/images/work-vectra.png" alt="VectraOps" loading="lazy">
+                    </div>
+                    <div class="preview-img" id="work-3" style="display: none;">
+                        <img src="assets/images/work-signum.png" alt="Signum CRM" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="industries" class="section industries-section" style="padding-left: 0; padding-right: 0; overflow: hidden;">
+        <div class="container text-center" style="margin-bottom: 24px;">
+            <h2 class="section-title title-anim" style="text-transform: uppercase; font-weight: 500; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 0;">
+                INDUSTRIES WE HAVE<br>
+                SEEN <span style="color: var(--primary-orange);">REMARKABLE SUCCESS</span> IN...
+            </h2>
+        </div>
+        
+        <div class="industries-carousel-wrapper" id="industries-drag-wrapper">
+            <div class="industries-carousel-track" id="industries-drag-track">
+                <!-- Card 1: Textile -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-textile.jpg" alt="Textile" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Textile</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2: Automotive -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-automotive.jpg" alt="Automotive" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Automotive</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3: Logistics -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-logistics.jpg" alt="Logistics" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Logistics</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4: Banking & Finance -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-banking.jpg" alt="Banking & Finance" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Banking & Finance</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5: Advertising -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-advertising.jpg" alt="Advertising" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Advertising</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6: Landscaping -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-landscaping.jpg" alt="Landscaping" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Landscaping</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 7: E commerce -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-ecommerce.jpg" alt="E commerce" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">E commerce</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 8: Health care -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-health.jpg" alt="Health care" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Health care</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 9: Real Estate -->
+                <div class="ind-card card-anim">
+                    <div class="ind-card-inner">
+                        <img src="assets/images/industry-realestate.jpg" alt="Real Estate" class="ind-img">
+                        <div class="ind-overlay">
+                            <h3 class="ind-title">Real Estate</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="tools-integration" class="section tools-integration-section">
+        <div class="container text-center relative">
+            <div class="glow-blob glow-left"></div>
+            <div class="glow-blob glow-right"></div>
+            
+            <h2 class="section-title title-anim text-white mb-4">Connect Your Favorite Tools</h2>
+            <p class="text-muted subtitle-anim" style="max-width: 900px; margin: 0 auto 60px; font-size: 1.05rem; line-height: 1.6;">
+                Our intelligent AI automation solutions plug into the platforms your team already relies on, including CRMs, ERPs, helpdesks, spreadsheets, and more. No need to change your stack. Our AI automation agency services work within the tools you already trust.
+            </p>
+
+            <div class="logos-grid card-anim">
+                <img src="assets/images/tools-grid.png" class="full-tools-img" alt="Tools Integrations">
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+        <div class="container faq-container">
+            <div class="faq-header title-anim">
+                <div class="hero-badge" style="margin-bottom: 16px;">
+                    Need to Know
+                </div>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item card-anim">
+                    <button class="faq-question">
+                        What Makes Automindix Different From Other Agencies?
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="text-muted">We focus completely on custom AI agents built specifically for your internal workflows, rather than out-of-the-box generic SaaS products.</p>
+                    </div>
+                </div>
+                <div class="faq-item card-anim">
+                    <button class="faq-question">
+                        How Does AI Enhance The Services Provided By Automindix?
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="text-muted">AI eliminates repetitive tasks, drastically reduces human error, and allows your team to focus on high-leverage strategic work.</p>
+                    </div>
+                </div>
+                <div class="faq-item card-anim">
+                    <button class="faq-question">
+                        Does Automindix Offer Customized Solutions?
+                        <i class="ph ph-caret-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p class="text-muted">Yes, every workflow and agent we build is bespoke and trained specifically on your company's data and standard operating procedures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="logo">
+                    <img src="assets/images/new-logo.png" alt="Automindix Logo" class="logo-icon">
+                </a>
+                <a href="contact.html" class="btn btn-primary">Let's Talk <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+            <div class="footer-bottom text-muted">
+                <p>&copy; 2026 Automindix Agency.</p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/pixelbyhunain/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="ph ph-linkedin-logo"></i>
+                    </a>
+                    <a href="https://www.instagram.com/auto.mindix/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="ph ph-instagram-logo"></i>
+                    </a>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- AI Chatbot -->
+    <div id="ai-chatbot" class="chatbot-container">
+        <!-- Chat Bubble -->
+        <div id="chat-bubble" class="chat-bubble">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <!-- Antenna -->
+                <rect x="11" y="2" width="2" height="4" rx="1"/>
+                <circle cx="12" cy="2" r="2"/>
+                <!-- Head -->
+                <rect x="5" y="6" width="14" height="12" rx="3"/>
+                <!-- Ears -->
+                <rect x="3" y="9" width="2" height="6" rx="1"/>
+                <rect x="19" y="9" width="2" height="6" rx="1"/>
+                <!-- Eyes -->
+                <circle cx="9" cy="11" r="1.5" fill="black"/>
+                <circle cx="15" cy="11" r="1.5" fill="black"/>
+                <!-- Smile -->
+                <path d="M9 14.5C10 15.5 14 15.5 15 14.5" stroke="black" stroke-width="1.5" stroke-linecap="round"/>
+                <!-- Chat Tail -->
+                <path d="M8 18L5 21V18H8Z" fill="white"/>
+            </svg>
+        </div>
+
+        <!-- Chat Window -->
+        <div id="chat-window" class="chat-window">
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="agent-avatar">
+                        <i class="ph ph-robot"></i>
+                        <span class="online-status"></span>
+                    </div>
+                    <div class="agent-details">
+                        <span class="agent-name">Automindix AI</span>
+                        <span class="agent-status">Online • Ready to help</span>
+                    </div>
+                </div>
+                <button id="close-chat" class="close-btn">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will be injected here -->
+            </div>
+
+            <div class="chat-input-area">
+                <div id="intent-suggestions" class="intent-suggestions">
+                    <!-- Suggestions will be injected here -->
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                    <button id="send-btn" class="send-btn">
+                        <i class="ph ph-paper-plane-right"></i>
+                    </button>
+                </div>
+                <div class="chat-footer">
+                    Powered by Automindix AI Automation
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="assets/images/slider_data.js"></script>
+    <script src="script.js?v=2"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>

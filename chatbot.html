@@ -1,0 +1,44 @@
+<div id="ai-chatbot" class="chatbot-container">
+    <!-- Chat Bubble -->
+    <div id="chat-bubble" class="chat-bubble">
+        <i class="ph ph-chat-centered-dots"></i>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="header-info">
+                <div class="agent-avatar">
+                    <i class="ph ph-robot"></i>
+                    <span class="online-status"></span>
+                </div>
+                <div class="agent-details">
+                    <span class="agent-name">Automindix AI</span>
+                    <span class="agent-status">Online • Ready to help</span>
+                </div>
+            </div>
+            <button id="close-chat" class="close-btn">
+                <i class="ph ph-x"></i>
+            </button>
+        </div>
+
+        <div id="chat-messages" class="chat-messages">
+            <!-- Messages will be injected here -->
+        </div>
+
+        <div class="chat-input-area">
+            <div id="intent-suggestions" class="intent-suggestions">
+                <!-- Suggestions will be injected here -->
+            </div>
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                <button id="send-btn" class="send-btn">
+                    <i class="ph ph-paper-plane-right"></i>
+                </button>
+            </div>
+            <div class="chat-footer">
+                Powered by Automindix AI Automation
+            </div>
+        </div>
+    </div>
+</div>
